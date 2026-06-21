@@ -1,0 +1,6 @@
+firstflow/credentials.json
+firstflow/token.json
+news-on-gmail/credentials.json
+news-on-gmail/token.json
+news-on-gmail/__pycache__/
+weather_agent/.env
